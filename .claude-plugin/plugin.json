@@ -1,0 +1,8 @@
+{
+  "name": "nectar",
+  "description": "Nectar — your global development orchestrator. Scans any project, understands the stack, translates plain English into precise actions, and guides you through the right plugins and commands at every step of the SDLC.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Krish"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "echo '🍯 Nectar is loaded. Type /nectar:go to initialize for this project.'",
+          "timeout": 5
+        }
+      ]
+    }
+  ]
+}
